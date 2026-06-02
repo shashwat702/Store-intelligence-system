@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-multipart
+pandas
+numpy
+opencv-python
+ultralytics
+supervision
+pytest
+httpx
+python-dotenv
